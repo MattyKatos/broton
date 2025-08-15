@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Broton</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/animejs/3.2.1/anime.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Main content -->
+        <div class="main-content">
+            <!-- Atom visualization with BROTON as nucleus -->
+            <div class="atom-container">
+                <svg class="atom-svg" width="600" height="600" viewBox="0 0 600 600" aria-label="Broton Atom">
+                    <!-- BROTON nucleus text exactly at center (300,300) -->
+                    <text class="nucleus-text" x="300" y="300" text-anchor="middle" dominant-baseline="middle">BROTON</text>
+
+                    <!-- Orbit group 1 -->
+                    <g class="orbit-group orbit-1">
+                        <circle class="orbit" cx="300" cy="300" r="75" />
+                        <!-- 2 electrons at 0°, 180° -->
+                        <g transform="rotate(0,300,300)"><circle class="electron" cx="300" cy="225" r="4" /></g>
+                        <g transform="rotate(180,300,300)"><circle class="electron" cx="300" cy="225" r="4" /></g>
+                    </g>
+
+                    <!-- Orbit group 2 -->
+                    <g class="orbit-group orbit-2">
+                        <circle class="orbit" cx="300" cy="300" r="110" />
+                        <!-- 8 electrons every 45° -->
+                        <g transform="rotate(0,300,300)"><circle class="electron" cx="300" cy="190" r="4" /></g>
+                        <g transform="rotate(45,300,300)"><circle class="electron" cx="300" cy="190" r="4" /></g>
+                        <g transform="rotate(90,300,300)"><circle class="electron" cx="300" cy="190" r="4" /></g>
+                        <g transform="rotate(135,300,300)"><circle class="electron" cx="300" cy="190" r="4" /></g>
+                        <g transform="rotate(180,300,300)"><circle class="electron" cx="300" cy="190" r="4" /></g>
+                        <g transform="rotate(225,300,300)"><circle class="electron" cx="300" cy="190" r="4" /></g>
+                        <g transform="rotate(270,300,300)"><circle class="electron" cx="300" cy="190" r="4" /></g>
+                        <g transform="rotate(315,300,300)"><circle class="electron" cx="300" cy="190" r="4" /></g>
+                    </g>
+
+                    <!-- Orbit group 3 -->
+                    <g class="orbit-group orbit-3">
+                        <circle class="orbit" cx="300" cy="300" r="145" />
+                        <!-- 6 electrons every 60° -->
+                        <g transform="rotate(0,300,300)"><circle class="electron" cx="300" cy="155" r="4" /></g>
+                        <g transform="rotate(60,300,300)"><circle class="electron" cx="300" cy="155" r="4" /></g>
+                        <g transform="rotate(120,300,300)"><circle class="electron" cx="300" cy="155" r="4" /></g>
+                        <g transform="rotate(180,300,300)"><circle class="electron" cx="300" cy="155" r="4" /></g>
+                        <g transform="rotate(240,300,300)"><circle class="electron" cx="300" cy="155" r="4" /></g>
+                        <g transform="rotate(300,300,300)"><circle class="electron" cx="300" cy="155" r="4" /></g>
+                    </g>
+
+                    <!-- Orbit group 4 -->
+                    <g class="orbit-group orbit-4">
+                        <circle class="orbit" cx="300" cy="300" r="180" />
+                        <!-- 4 electrons every 90° -->
+                        <g transform="rotate(0,300,300)"><circle class="electron" cx="300" cy="120" r="4" /></g>
+                        <g transform="rotate(90,300,300)"><circle class="electron" cx="300" cy="120" r="4" /></g>
+                        <g transform="rotate(180,300,300)"><circle class="electron" cx="300" cy="120" r="4" /></g>
+                        <g transform="rotate(270,300,300)"><circle class="electron" cx="300" cy="120" r="4" /></g>
+                    </g>
+                </svg>
+            </div>
+            <!-- Background audio -->
+            <audio id="bg-audio" src="free.mp3" preload="auto" loop></audio>
+            
+            <!-- Navigation -->
+            <nav class="navigation">
+                <a href="#" class="nav-link">Home</a>
+                <a href="#" class="nav-link">Portfolio</a>
+                <a href="#" class="nav-link dropdown">
+                    Jellyfin
+                    <span class="dropdown-arrow">▼</span>
+                </a>
+                <a href="#" class="nav-link dropdown">
+                    Kavita
+                    <span class="dropdown-arrow">▼</span>
+                </a>
+                <a href="#" class="nav-link dropdown">
+                    Proxmox
+                    <span class="dropdown-arrow">▼</span>
+                </a>
+            </nav>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
